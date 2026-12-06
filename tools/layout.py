@@ -25,12 +25,13 @@ def Y(row: int) -> int:
     return 490 + 980 * (row - 1)
 
 LAYOUTS = {
-    # 3x3 rooms with the tomb as a dead end north of the middle column; chapel in the centre
+    # 3x3 rooms with the tomb as a dead end north of the middle column; chapel in the centre,
+    # joined to the entrance hall by a 3-square passage (the wide variants)
     "3x3": ([
         ("tomb-end", X["M"], Y(1), 0),
         ("columbarium-l", X["L"], Y(2), 0), ("columbarium-hall", X["M"], Y(2), 0), ("columbarium-l", X["R"], Y(2), 90),
-        ("crypt-t", X["L"], Y(3), 0), ("chapel", X["M"], Y(3), 0), ("crypt-t", X["R"], Y(3), 180),
-        ("columbarium-l", X["L"], Y(4), 270), ("entrance", X["M"], Y(4), 0), ("columbarium-l", X["R"], Y(4), 180),
+        ("crypt-t", X["L"], Y(3), 0), ("chapel-wide", X["M"], Y(3), 0), ("crypt-t", X["R"], Y(3), 180),
+        ("columbarium-l", X["L"], Y(4), 270), ("entrance-wide", X["M"], Y(4), 0), ("columbarium-l", X["R"], Y(4), 180),
         ("porch", X["M"], 3920 + 280, 0),
     ], 3220, 3920 + 560),
     # first version: 3x5 rooms, tomb in the north row

@@ -253,8 +253,13 @@ def chapel() -> Prefab:
     braziers flanking the altar are unlit in the art; each has a hidden lit
     overlay and a light source the GM can switch on.
     """
+    return Prefab("chapel", "Chapel of Kelemvor (axis, 7x5)", "Axis", _chapel(1, "chapel"),
+                  {"N", "E", "S", "W"}, sockets=False)
+
+
+def _chapel(south_width: int, tag: str) -> Canvas:
     cv = Canvas(9, 7, floor_offset=(1, 1))
-    room = Room(cv, 140, 140, 1120, 840)
+    room = Room(cv, 140, 140, 1120, 840, widths={"S": south_width})
     room.build({"N", "E", "S", "W"})
     cv.fa_prop(STATUE_BASE, 630, 420, squares=1.0)
     cv.fa_prop(DEATH_STATUE, 630, 420, squares=1.0)
@@ -262,10 +267,17 @@ def chapel() -> Prefab:
     cv.fa_prop(SCALES, 630, 628, squares=0.8)
     for x in (420, 840):
         cv.fa_prop(BRAZIER, x, 630, squares=1.0)
-        cv.fa_overlay(f"chapel-brazier-lit-{'w' if x < 630 else 'e'}", BRAZIER_LIT, x, 630, squares=1.0)
+        cv.fa_overlay(f"{tag}-brazier-lit-{'w' if x < 630 else 'e'}", BRAZIER_LIT, x, 630, squares=1.0)
         cv.light(x, 630, **FIRE_LIGHT)
         cv.fa_prop(CANDELABRA, x, 280, squares=1.0)
-    return Prefab("chapel", "Chapel of Kelemvor (axis, 7x5)", "Axis", cv, {"N", "E", "S", "W"}, sockets=False)
+    return cv
+
+
+def chapel_wide() -> Prefab:
+    """The chapel with a 3-square south entrance, for a wide passage from a wide-north entrance hall.
+    The braziers flanking the altar stand on the lines of the wide passage's walls."""
+    return Prefab("chapel-wide", "Chapel of Kelemvor, wide south entrance (axis, 7x5)", "Axis",
+                  _chapel(3, "chapel-wide"), {"N", "E", "S", "W"}, sockets=False)
 
 
 DAIS = "Structures/Platforms/Dwarven/Dwarven_Dias_Rectangle_Stone_Slate_Metal_Brass_B1_4x3.png"
@@ -322,6 +334,27 @@ PEW = "Furniture/Seating/Benches/Pews/Pew_Wood_Dark_A_2x1.png"
 FLOOR_SEAL = "Overlays_and_Effects/Magic/Magic_Circles/MagicCircle_Engraved_A_2x2.png"
 
 
+def _entrance(north_width: int, tag: str) -> Canvas:
+    cv = Canvas(9, 7, floor_offset=(0, 0))
+    room = Room(cv, 140, 140, 1120, 840, widths={"S": 7, "N": north_width})   # the whole south wall is open
+    cv.ground(0, 840, cv.W, 980, GRASS)      # lawn either side of the open front, continues the porch
+    room.build({"N", "E", "W", "S"})
+    cv.fa_prop(FLOOR_SEAL, 630, 490, squares=1.0, layer=-1)
+    if north_width == 1:
+        for x in (350, 910):
+            cv.fa_prop(PEW, x, 215, squares=1.0)
+    else:
+        # only two squares of wall remain either side of the wide exit: shorter pews against
+        # the north wall (same line as the standard hall), clear of the corner columns
+        for x in (313, 947):
+            cv.fa_prop(PEW, x, 215, squares=0.8)
+    for x in (300, 960):
+        cv.fa_prop(BRAZIER, x, 745, squares=1.0)
+        cv.fa_overlay(f"{tag}-brazier-lit-{'w' if x < 630 else 'e'}", BRAZIER_LIT, x, 745, squares=1.0)
+        cv.light(x, 745, **FIRE_LIGHT)
+    return cv
+
+
 def entrance() -> Prefab:
     """7x5 entrance hall at the south end of the axis. Open N, E, W; the whole south wall
     is open (7 squares, no door) onto the porch. Symmetric about the N-S axis.
@@ -329,18 +362,14 @@ def entrance() -> Prefab:
     Mourners' pews along the north wall, an engraved seal in the floor, and two
     braziers either side of the entrance with hidden lit overlays and light sources.
     """
-    cv = Canvas(9, 7, floor_offset=(0, 0))
-    room = Room(cv, 140, 140, 1120, 840, widths={"S": 7})   # the whole south wall is open
-    cv.ground(0, 840, cv.W, 980, GRASS)      # lawn either side of the open front, continues the porch
-    room.build({"N", "E", "W", "S"})
-    cv.fa_prop(FLOOR_SEAL, 630, 490, squares=1.0, layer=-1)
-    for x in (350, 910):
-        cv.fa_prop(PEW, x, 215, squares=1.0)
-    for x in (300, 960):
-        cv.fa_prop(BRAZIER, x, 745, squares=1.0)
-        cv.fa_overlay(f"entrance-brazier-lit-{'w' if x < 630 else 'e'}", BRAZIER_LIT, x, 745, squares=1.0)
-        cv.light(x, 745, **FIRE_LIGHT)
-    return Prefab("entrance", "Entrance hall (axis, 7x5)", "Axis", cv, {"N", "E", "W", "S"}, sockets=False)
+    return Prefab("entrance", "Entrance hall (axis, 7x5)", "Axis", _entrance(1, "entrance"),
+                  {"N", "E", "W", "S"}, sockets=False)
+
+
+def entrance_wide() -> Prefab:
+    """The entrance hall with a 3-square north exit, for a wide passage to a wide-south chapel."""
+    return Prefab("entrance-wide", "Entrance hall, wide north exit (axis, 7x5)", "Axis",
+                  _entrance(3, "entrance-wide"), {"N", "E", "W", "S"}, sockets=False)
 
 
 STEP = "Structures/Stairs_and_Ladders/Stairs_Stone/Stairs_Stone_Slate_C_1x1.png"
@@ -383,9 +412,11 @@ BUILDERS = {
     "crypt-t": crypt_t,
     "columbarium-hall": columbarium_hall,
     "chapel": chapel,
+    "chapel-wide": chapel_wide,
     "tomb": tomb,
     "tomb-end": tomb_end,
     "entrance": entrance,
+    "entrance-wide": entrance_wide,
     "porch": porch,
 }
 ORDER = list(BUILDERS)

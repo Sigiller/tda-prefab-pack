@@ -1,0 +1,641 @@
+{
+ "note": "Tomb of Phylax, signed off 2026-12-06 on the local scene. Map pixels, origin top-left, grid 140; tile x/y = centre (Foundry v14). backgroundColor goes to the scene's level background (v14). Build: spawn the prefabs of layout.py --layout=3x3 (chapel-wide and entrance-wide since pack 1.2.0), unhide their lights and lit overlays, then create the `decor` tiles and the `lights` (candle glows, no tda-hub flag).",
+ "scene": {
+  "name": "Tomb of Phylax",
+  "width": 3220,
+  "height": 4480,
+  "padding": 0,
+  "gridSize": 140,
+  "gridType": 1,
+  "backgroundColor": "#17161d",
+  "darknessLevel": 1,
+  "globalLight": false,
+  "tokenVision": true
+ },
+ "layout": "3x3",
+ "prefabLightsHidden": false,
+ "litOverlaysHidden": false,
+ "decor": [
+  {
+   "src": "tiles/Natural_Decor/Webs/Cobwebs/Cobweb_Black_A9_2x2.png",
+   "x": 202,
+   "y": 1182,
+   "width": 224,
+   "height": 224,
+   "rotation": 0,
+   "sort": 15
+  },
+  {
+   "src": "tiles/Decor/Pottery/Urn_Marble_White_Side_Spill_A_1x1.png",
+   "x": 280,
+   "y": 1190,
+   "width": 140,
+   "height": 140,
+   "rotation": 30,
+   "sort": 16
+  },
+  {
+   "src": "tiles/Lightsources/Candles/Arranged_Candles/Candles_Black_Arranged_A2_1x1.png",
+   "x": 490,
+   "y": 1540,
+   "width": 112,
+   "height": 112,
+   "rotation": 0,
+   "sort": 17
+  },
+  {
+   "src": "tiles/Natural_Decor/Webs/Cobwebs/Cobweb_Black_A9_2x2.png",
+   "x": 3018,
+   "y": 1182,
+   "width": 224,
+   "height": 224,
+   "rotation": 90,
+   "sort": 18
+  },
+  {
+   "src": "tiles/Decor/Pottery/Urn_Marble_White_Side_Spill_A_1x1.png",
+   "x": 2940,
+   "y": 1190,
+   "width": 140,
+   "height": 140,
+   "rotation": 30,
+   "sort": 19
+  },
+  {
+   "src": "tiles/Lightsources/Candles/Arranged_Candles/Candles_Black_Arranged_A1_1x1.png",
+   "x": 2731,
+   "y": 1520,
+   "width": 112,
+   "height": 112,
+   "rotation": 90,
+   "sort": 20
+  },
+  {
+   "src": "tiles/Natural_Decor/Webs/Cobwebs/Cobweb_Black_A9_2x2.png",
+   "x": 202,
+   "y": 3718,
+   "width": 224,
+   "height": 224,
+   "rotation": 270,
+   "sort": 21
+  },
+  {
+   "src": "tiles/Decor/Pottery/Urn_Marble_White_Side_Spill_A_1x1.png",
+   "x": 280,
+   "y": 3710,
+   "width": 140,
+   "height": 140,
+   "rotation": 0,
+   "sort": 22
+  },
+  {
+   "src": "tiles/Lightsources/Candles/Arranged_Candles/Candles_Black_Arranged_A1_1x1.png",
+   "x": 539,
+   "y": 3431,
+   "width": 112,
+   "height": 112,
+   "rotation": 0,
+   "sort": 23
+  },
+  {
+   "src": "tiles/Natural_Decor/Webs/Cobwebs/Cobweb_Black_A9_2x2.png",
+   "x": 3018,
+   "y": 3718,
+   "width": 224,
+   "height": 224,
+   "rotation": 180,
+   "sort": 24
+  },
+  {
+   "src": "tiles/Decor/Pottery/Urn_Marble_White_Side_Spill_A_1x1.png",
+   "x": 2940,
+   "y": 3710,
+   "width": 140,
+   "height": 140,
+   "rotation": 30,
+   "sort": 25
+  },
+  {
+   "src": "tiles/Lightsources/Candles/Arranged_Candles/Candles_Black_Arranged_A1_1x1.png",
+   "x": 2689,
+   "y": 3433,
+   "width": 112,
+   "height": 112,
+   "rotation": 190,
+   "sort": 26
+  },
+  {
+   "src": "tiles/Gore/Bones/Arranged_Bones/Bones_White_Arranged_A3_2x2.png",
+   "x": 450,
+   "y": 2680,
+   "width": 154,
+   "height": 154,
+   "rotation": 0,
+   "sort": 27
+  },
+  {
+   "src": "tiles/Rubble/Rubble_Pieces/Stone/Rubble_Stone_Slate_A11_1x1.png",
+   "x": 550,
+   "y": 2300,
+   "width": 126,
+   "height": 126,
+   "rotation": 19,
+   "sort": 28
+  },
+  {
+   "src": "tiles/Rubble/Rubble_Pieces/Stone/Rubble_Stone_Slate_A12_1x1.png",
+   "x": 580,
+   "y": 2610,
+   "width": 126,
+   "height": 126,
+   "rotation": 44,
+   "sort": 29
+  },
+  {
+   "src": "tiles/Natural_Decor/Webs/Cobwebs/Cobweb_Black_A3_1x1.png",
+   "x": 778,
+   "y": 2162,
+   "width": 140,
+   "height": 140,
+   "rotation": 90,
+   "sort": 30
+  },
+  {
+   "src": "tiles/Natural_Decor/Webs/Cobwebs/Cobweb_Black_A3_1x1.png",
+   "x": 778,
+   "y": 2738,
+   "width": 140,
+   "height": 140,
+   "rotation": 180,
+   "sort": 31
+  },
+  {
+   "src": "tiles/Gore/Bones/Arranged_Bones/Bones_White_Arranged_A3_2x2.png",
+   "x": 2770,
+   "y": 2680,
+   "width": 154,
+   "height": 154,
+   "rotation": 90,
+   "sort": 32
+  },
+  {
+   "src": "tiles/Rubble/Rubble_Pieces/Stone/Rubble_Stone_Slate_A11_1x1.png",
+   "x": 2670,
+   "y": 2300,
+   "width": 126,
+   "height": 126,
+   "rotation": 214,
+   "sort": 33
+  },
+  {
+   "src": "tiles/Rubble/Rubble_Pieces/Stone/Rubble_Stone_Slate_A12_1x1.png",
+   "x": 2640,
+   "y": 2610,
+   "width": 126,
+   "height": 126,
+   "rotation": 35,
+   "sort": 34
+  },
+  {
+   "src": "tiles/Natural_Decor/Webs/Cobwebs/Cobweb_Black_A3_1x1.png",
+   "x": 2442,
+   "y": 2162,
+   "width": 140,
+   "height": 140,
+   "rotation": 0,
+   "sort": 35
+  },
+  {
+   "src": "tiles/Natural_Decor/Webs/Cobwebs/Cobweb_Black_A3_1x1.png",
+   "x": 2442,
+   "y": 2738,
+   "width": 140,
+   "height": 140,
+   "rotation": 270,
+   "sort": 36
+  },
+  {
+   "src": "tiles/Flora/Flowers/Flower_White_A2_1x1.png",
+   "x": 1290,
+   "y": 1330,
+   "width": 98,
+   "height": 98,
+   "rotation": 0,
+   "sort": 37
+  },
+  {
+   "src": "tiles/Flora/Flowers/Flower_White_A1_1x1.png",
+   "x": 1290,
+   "y": 1650,
+   "width": 98,
+   "height": 98,
+   "rotation": 0,
+   "sort": 38
+  },
+  {
+   "src": "tiles/Flora/Flowers/Flower_White_A5_1x1.png",
+   "x": 1930,
+   "y": 1330,
+   "width": 98,
+   "height": 98,
+   "rotation": 0,
+   "sort": 39
+  },
+  {
+   "src": "tiles/Flora/Flowers/Flower_White_A4_1x1.png",
+   "x": 1930,
+   "y": 1650,
+   "width": 98,
+   "height": 98,
+   "rotation": 0,
+   "sort": 40
+  },
+  {
+   "src": "tiles/Decor/Pottery/Urn_Marble_White_Side_Broken_A_1x1.png",
+   "x": 1310,
+   "y": 1740,
+   "width": 140,
+   "height": 140,
+   "rotation": 20,
+   "sort": 41
+  },
+  {
+   "src": "tiles/Lightsources/Candles/Arranged_Candles/Candles_Black_Arranged_A2_1x1.png",
+   "x": 1505,
+   "y": 2565,
+   "width": 84,
+   "height": 84,
+   "rotation": 0,
+   "sort": 42
+  },
+  {
+   "src": "tiles/Lightsources/Candles/Arranged_Candles/Candles_Black_Arranged_A3_1x1.png",
+   "x": 1715,
+   "y": 2565,
+   "width": 84,
+   "height": 84,
+   "rotation": 0,
+   "sort": 43
+  },
+  {
+   "src": "tiles/Flora/Flowers/Flower_Black_A1_1x1.png",
+   "x": 1540,
+   "y": 2740,
+   "width": 84,
+   "height": 84,
+   "rotation": 289,
+   "sort": 44
+  },
+  {
+   "src": "tiles/Flora/Flowers/Flower_Black_A1_1x1.png",
+   "x": 1610,
+   "y": 2740,
+   "width": 84,
+   "height": 84,
+   "rotation": 114,
+   "sort": 45
+  },
+  {
+   "src": "tiles/Flora/Flowers/Flower_Black_A6_1x1.png",
+   "x": 1680,
+   "y": 2740,
+   "width": 84,
+   "height": 84,
+   "rotation": 321,
+   "sort": 46
+  },
+  {
+   "src": "tiles/Natural_Decor/Leaves/Fallen_Leaf_Yellow_C4_1x1.png",
+   "x": 1770,
+   "y": 3699,
+   "width": 126,
+   "height": 126,
+   "rotation": 203,
+   "sort": 47
+  },
+  {
+   "src": "tiles/Natural_Decor/Leaves/Fallen_Leaf_Brown1_C15_1x1.png",
+   "x": 1227,
+   "y": 3692,
+   "width": 126,
+   "height": 126,
+   "rotation": 68,
+   "sort": 48
+  },
+  {
+   "src": "tiles/Natural_Decor/Leaves/Fallen_Leaf_Brown2_C27_1x1.png",
+   "x": 1327,
+   "y": 3688,
+   "width": 126,
+   "height": 126,
+   "rotation": 60,
+   "sort": 49
+  },
+  {
+   "src": "tiles/Natural_Decor/Leaves/Fallen_Leaf_Yellow_C20_1x1.png",
+   "x": 1753,
+   "y": 3758,
+   "width": 126,
+   "height": 126,
+   "rotation": 349,
+   "sort": 50
+  },
+  {
+   "src": "tiles/Natural_Decor/Leaves/Fallen_Leaf_Brown1_C7_1x1.png",
+   "x": 1775,
+   "y": 3696,
+   "width": 126,
+   "height": 126,
+   "rotation": 327,
+   "sort": 51
+  },
+  {
+   "src": "tiles/Natural_Decor/Leaves/Fallen_Leaf_Brown1_C24_1x1.png",
+   "x": 1279,
+   "y": 3690,
+   "width": 126,
+   "height": 126,
+   "rotation": 32,
+   "sort": 52
+  },
+  {
+   "src": "tiles/Natural_Decor/Leaves/Fallen_Leaf_Yellow_C4_1x1.png",
+   "x": 1813,
+   "y": 3602,
+   "width": 126,
+   "height": 126,
+   "rotation": 254,
+   "sort": 53
+  },
+  {
+   "src": "tiles/Natural_Decor/Leaves/Fallen_Leaf_Yellow_C35_1x1.png",
+   "x": 1617,
+   "y": 3748,
+   "width": 126,
+   "height": 126,
+   "rotation": 160,
+   "sort": 54
+  },
+  {
+   "src": "tiles/Natural_Decor/Leaves/Fallen_Leaf_Brown2_C38_1x1.png",
+   "x": 1644,
+   "y": 3642,
+   "width": 126,
+   "height": 126,
+   "rotation": 153,
+   "sort": 55
+  },
+  {
+   "src": "tiles/Flora/Flowers/Flower_White_A2_1x1.png",
+   "x": 1570,
+   "y": 655,
+   "width": 84,
+   "height": 84,
+   "rotation": 92,
+   "sort": 58
+  },
+  {
+   "src": "tiles/Flora/Flowers/Flower_White_A6_1x1.png",
+   "x": 1650,
+   "y": 655,
+   "width": 84,
+   "height": 84,
+   "rotation": 124,
+   "sort": 59
+  },
+  {
+   "src": "tiles/Natural_Decor/Webs/Cobwebs/Cobweb_Black_A3_1x1.png",
+   "x": 1182,
+   "y": 778,
+   "width": 140,
+   "height": 140,
+   "rotation": 270,
+   "sort": 60
+  },
+  {
+   "src": "tiles/Natural_Decor/Webs/Cobwebs/Cobweb_Black_A3_1x1.png",
+   "x": 2038,
+   "y": 778,
+   "width": 140,
+   "height": 140,
+   "rotation": 180,
+   "sort": 61
+  },
+  {
+   "src": "tiles/Natural_Decor/Leaves/Fallen_Leaf_Brown1_C37_1x1.png",
+   "x": 1447,
+   "y": 4208,
+   "width": 126,
+   "height": 126,
+   "rotation": 253,
+   "sort": 62
+  },
+  {
+   "src": "tiles/Natural_Decor/Leaves/Fallen_Leaf_Red_C29_1x1.png",
+   "x": 1434,
+   "y": 4251,
+   "width": 126,
+   "height": 126,
+   "rotation": 37,
+   "sort": 63
+  },
+  {
+   "src": "tiles/Natural_Decor/Leaves/Fallen_Leaf_Brown1_C33_1x1.png",
+   "x": 1568,
+   "y": 4024,
+   "width": 126,
+   "height": 126,
+   "rotation": 175,
+   "sort": 64
+  },
+  {
+   "src": "tiles/Natural_Decor/Leaves/Fallen_Leaf_Yellow_C32_1x1.png",
+   "x": 1571,
+   "y": 3960,
+   "width": 126,
+   "height": 126,
+   "rotation": 342,
+   "sort": 65
+  },
+  {
+   "src": "tiles/Natural_Decor/Leaves/Fallen_Leaf_Brown1_C36_1x1.png",
+   "x": 1726,
+   "y": 4344,
+   "width": 126,
+   "height": 126,
+   "rotation": 160,
+   "sort": 66
+  },
+  {
+   "src": "tiles/Natural_Decor/Leaves/Fallen_Leaf_Red_C23_1x1.png",
+   "x": 1748,
+   "y": 4194,
+   "width": 126,
+   "height": 126,
+   "rotation": 296,
+   "sort": 67
+  },
+  {
+   "src": "tiles/Natural_Decor/Leaves/Fallen_Leaf_Multicolour_C5_1x1.png",
+   "x": 2000,
+   "y": 3987,
+   "width": 126,
+   "height": 126,
+   "rotation": 138,
+   "sort": 68
+  },
+  {
+   "src": "tiles/Natural_Decor/Leaves/Fallen_Leaf_Multicolour_C43_1x1.png",
+   "x": 1206,
+   "y": 3971,
+   "width": 126,
+   "height": 126,
+   "rotation": 359,
+   "sort": 69
+  },
+  {
+   "src": "tiles/Natural_Decor/Leaves/Fallen_Leaf_Red_C42_1x1.png",
+   "x": 1731,
+   "y": 4288,
+   "width": 126,
+   "height": 126,
+   "rotation": 228,
+   "sort": 70
+  },
+  {
+   "src": "tiles/Natural_Decor/Leaves/Fallen_Leaf_Red_C25_1x1.png",
+   "x": 2048,
+   "y": 4282,
+   "width": 126,
+   "height": 126,
+   "rotation": 177,
+   "sort": 71
+  }
+ ],
+ "lights": [
+  {
+   "x": 490,
+   "y": 1540,
+   "config": {
+    "bright": 0.5,
+    "dim": 1,
+    "color": "#ff9a3c",
+    "alpha": 0.35,
+    "luminosity": 0.5,
+    "animation": {
+     "type": "flame",
+     "speed": 2,
+     "intensity": 3,
+     "reverse": false
+    },
+    "negative": false,
+    "priority": 0,
+    "angle": 360,
+    "coloration": 1,
+    "attenuation": 0.5,
+    "saturation": 0,
+    "contrast": 0,
+    "shadows": 0,
+    "darkness": {
+     "min": 0,
+     "max": 1
+    }
+   },
+   "walls": true,
+   "vision": false
+  },
+  {
+   "x": 534,
+   "y": 3430,
+   "config": {
+    "bright": 0.5,
+    "dim": 1,
+    "color": "#ff9a3c",
+    "alpha": 0.35,
+    "luminosity": 0.5,
+    "animation": {
+     "type": "flame",
+     "speed": 2,
+     "intensity": 3,
+     "reverse": false
+    },
+    "negative": false,
+    "priority": 0,
+    "angle": 360,
+    "coloration": 1,
+    "attenuation": 0.5,
+    "saturation": 0,
+    "contrast": 0,
+    "shadows": 0,
+    "darkness": {
+     "min": 0,
+     "max": 1
+    }
+   },
+   "walls": true,
+   "vision": false
+  },
+  {
+   "x": 2730,
+   "y": 1523,
+   "config": {
+    "bright": 0.5,
+    "dim": 1,
+    "color": "#ff9a3c",
+    "alpha": 0.35,
+    "luminosity": 0.5,
+    "animation": {
+     "type": "flame",
+     "speed": 2,
+     "intensity": 3,
+     "reverse": false
+    },
+    "negative": false,
+    "priority": 0,
+    "angle": 360,
+    "coloration": 1,
+    "attenuation": 0.5,
+    "saturation": 0,
+    "contrast": 0,
+    "shadows": 0,
+    "darkness": {
+     "min": 0,
+     "max": 1
+    }
+   },
+   "walls": true,
+   "vision": false
+  },
+  {
+   "x": 2686,
+   "y": 3439,
+   "config": {
+    "bright": 0.5,
+    "dim": 1,
+    "color": "#ff9a3c",
+    "alpha": 0.35,
+    "luminosity": 0.5,
+    "animation": {
+     "type": "flame",
+     "speed": 2,
+     "intensity": 3,
+     "reverse": false
+    },
+    "negative": false,
+    "priority": 0,
+    "angle": 360,
+    "coloration": 1,
+    "attenuation": 0.5,
+    "saturation": 0,
+    "contrast": 0,
+    "shadows": 0,
+    "darkness": {
+     "min": 0,
+     "max": 1
+    }
+   },
+   "walls": true,
+   "vision": false
+  }
+ ]
+}

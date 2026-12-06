@@ -1344,6 +1344,266 @@
       ]
     },
     {
+      "id": "chapel-wide",
+      "baseId": "chapel-wide",
+      "name": "Chapel of Kelemvor, wide south entrance (axis, 7x5)",
+      "categoryPath": [
+        "Axis"
+      ],
+      "tile": {
+        "texture": "modules/tda-prefab-pack/assets/rooms/chapel-wide.webp",
+        "thumbnail": "modules/tda-prefab-pack/packs/_thumbs/mausoleum/chapel-wide.webp",
+        "width": 1260,
+        "height": 980
+      },
+      "walls": [
+        {
+          "c": [
+            560,
+            0,
+            560,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            700,
+            0,
+            700,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            140,
+            140,
+            560,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            700,
+            140,
+            1120,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            1120,
+            420,
+            1260,
+            420
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            1120,
+            560,
+            1260,
+            560
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            1120,
+            140,
+            1120,
+            420
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            1120,
+            560,
+            1120,
+            840
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            420,
+            840,
+            420,
+            980
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            840,
+            840,
+            840,
+            980
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            140,
+            840,
+            420,
+            840
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            840,
+            840,
+            1120,
+            840
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            0,
+            420,
+            140,
+            420
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            0,
+            560,
+            140,
+            560
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            140,
+            140,
+            140,
+            420
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            140,
+            560,
+            140,
+            840
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        }
+      ],
+      "lights": [
+        {
+          "x": 420,
+          "y": 630,
+          "config": {
+            "bright": 1,
+            "dim": 3,
+            "color": "#ff9a3c",
+            "alpha": 0.35,
+            "luminosity": 0.5,
+            "animation": {
+              "type": "torch",
+              "speed": 2,
+              "intensity": 3
+            }
+          }
+        },
+        {
+          "x": 840,
+          "y": 630,
+          "config": {
+            "bright": 1,
+            "dim": 3,
+            "color": "#ff9a3c",
+            "alpha": 0.35,
+            "luminosity": 0.5,
+            "animation": {
+              "type": "torch",
+              "speed": 2,
+              "intensity": 3
+            }
+          }
+        }
+      ],
+      "secondaryTiles": [
+        {
+          "texture": "modules/tda-prefab-pack/assets/overlays/chapel-wide-brazier-lit-w.webp",
+          "x": 350,
+          "y": 560,
+          "width": 140,
+          "height": 140,
+          "hidden": true
+        },
+        {
+          "texture": "modules/tda-prefab-pack/assets/overlays/chapel-wide-brazier-lit-e.webp",
+          "x": 770,
+          "y": 560,
+          "width": 140,
+          "height": 140,
+          "hidden": true
+        }
+      ]
+    },
+    {
       "id": "tomb",
       "baseId": "tomb",
       "name": "Tomb of the founder (axis, 7x5)",
@@ -2003,6 +2263,242 @@
         },
         {
           "texture": "modules/tda-prefab-pack/assets/overlays/entrance-brazier-lit-e.webp",
+          "x": 890,
+          "y": 675,
+          "width": 140,
+          "height": 140,
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": "entrance-wide",
+      "baseId": "entrance-wide",
+      "name": "Entrance hall, wide north exit (axis, 7x5)",
+      "categoryPath": [
+        "Axis"
+      ],
+      "tile": {
+        "texture": "modules/tda-prefab-pack/assets/rooms/entrance-wide.webp",
+        "thumbnail": "modules/tda-prefab-pack/packs/_thumbs/mausoleum/entrance-wide.webp",
+        "width": 1260,
+        "height": 980
+      },
+      "walls": [
+        {
+          "c": [
+            420,
+            0,
+            420,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            840,
+            0,
+            840,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            140,
+            140,
+            420,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            840,
+            140,
+            1120,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            1120,
+            420,
+            1260,
+            420
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            1120,
+            560,
+            1260,
+            560
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            1120,
+            140,
+            1120,
+            420
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            1120,
+            560,
+            1120,
+            840
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            140,
+            840,
+            140,
+            980
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            1120,
+            840,
+            1120,
+            980
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            0,
+            420,
+            140,
+            420
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            0,
+            560,
+            140,
+            560
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            140,
+            140,
+            140,
+            420
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            140,
+            560,
+            140,
+            840
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        }
+      ],
+      "lights": [
+        {
+          "x": 300,
+          "y": 745,
+          "config": {
+            "bright": 1,
+            "dim": 3,
+            "color": "#ff9a3c",
+            "alpha": 0.35,
+            "luminosity": 0.5,
+            "animation": {
+              "type": "torch",
+              "speed": 2,
+              "intensity": 3
+            }
+          }
+        },
+        {
+          "x": 960,
+          "y": 745,
+          "config": {
+            "bright": 1,
+            "dim": 3,
+            "color": "#ff9a3c",
+            "alpha": 0.35,
+            "luminosity": 0.5,
+            "animation": {
+              "type": "torch",
+              "speed": 2,
+              "intensity": 3
+            }
+          }
+        }
+      ],
+      "secondaryTiles": [
+        {
+          "texture": "modules/tda-prefab-pack/assets/overlays/entrance-wide-brazier-lit-w.webp",
+          "x": 230,
+          "y": 675,
+          "width": 140,
+          "height": 140,
+          "hidden": true
+        },
+        {
+          "texture": "modules/tda-prefab-pack/assets/overlays/entrance-wide-brazier-lit-e.webp",
           "x": 890,
           "y": 675,
           "width": 140,
