@@ -1,0 +1,34 @@
+{
+  "id": "tda-prefab-pack",
+  "title": "TDA Prefab Pack (Sigiller)",
+  "description": "<p>Custom Archive Engine prefab packs built from The Dungeon Archive modular dungeon art and Forgotten Adventures assets. Mausoleum pack: 5×5 columbaria and crypts, 7×5 halls, a Kelemvor chapel, a ruler's tomb and an entrance, joined by 1-square passages. Grid 140 px. Foundry v14.</p>",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Sigiller",
+      "url": "https://github.com/Sigiller",
+      "flags": {}
+    }
+  ],
+  "url": "https://github.com/Sigiller/tda-prefab-pack",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.367"
+  },
+  "relationships": {
+    "requires": [
+      {
+        "id": "archive-engine",
+        "type": "module",
+        "manifest": "https://www.dropbox.com/scl/fi/k54pod2bfy5ea6wjsaf6z/module.json?rlkey=nr1jasuzd4akvva7xb8i8e45b&st=4n2vj83v&dl=1",
+        "compatibility": {}
+      }
+    ]
+  },
+  "flags": {
+    "tdaPrefabsPack": true,
+    "tdaPrefabPacks": [
+      "packs/mausoleum.json"
+    ]
+  }
+}

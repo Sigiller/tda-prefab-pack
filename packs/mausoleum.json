@@ -1,0 +1,1863 @@
+{
+  "formatVersion": 2,
+  "pack": {
+    "id": "mausoleum",
+    "name": "Mausoleum (TDA + FA)",
+    "gridSizePx": 140,
+    "family": "mausoleum"
+  },
+  "prefabs": [
+    {
+      "id": "columbarium-l",
+      "baseId": "columbarium-l",
+      "name": "Columbarium (corner)",
+      "categoryPath": [
+        "Side Chambers"
+      ],
+      "tile": {
+        "texture": "modules/tda-prefab-pack/assets/rooms/columbarium-l.webp",
+        "thumbnail": "modules/tda-prefab-pack/packs/_thumbs/mausoleum/columbarium-l.webp",
+        "width": 980,
+        "height": 980
+      },
+      "walls": [
+        {
+          "c": [
+            280,
+            35,
+            700,
+            35
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            280,
+            35,
+            280,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            420,
+            35,
+            420,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            560,
+            35,
+            560,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            700,
+            35,
+            700,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            140,
+            140,
+            280,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            700,
+            140,
+            840,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            840,
+            420,
+            980,
+            420
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            840,
+            560,
+            980,
+            560
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            840,
+            140,
+            840,
+            420
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            840,
+            560,
+            840,
+            840
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            420,
+            840,
+            420,
+            980
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            560,
+            840,
+            560,
+            980
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            140,
+            840,
+            420,
+            840
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            560,
+            840,
+            840,
+            840
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            35,
+            280,
+            35,
+            700
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            35,
+            280,
+            140,
+            280
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            35,
+            420,
+            140,
+            420
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            35,
+            560,
+            140,
+            560
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            35,
+            700,
+            140,
+            700
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            140,
+            140,
+            140,
+            280
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            140,
+            700,
+            140,
+            840
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        }
+      ],
+      "lights": [],
+      "generation": {
+        "sockets": {
+          "top": "empty",
+          "right": "arch1",
+          "bottom": "arch1",
+          "left": "empty"
+        }
+      }
+    },
+    {
+      "id": "columbarium-t",
+      "baseId": "columbarium-t",
+      "name": "Columbarium (T-junction)",
+      "categoryPath": [
+        "Side Chambers"
+      ],
+      "tile": {
+        "texture": "modules/tda-prefab-pack/assets/rooms/columbarium-t.webp",
+        "thumbnail": "modules/tda-prefab-pack/packs/_thumbs/mausoleum/columbarium-t.webp",
+        "width": 980,
+        "height": 980
+      },
+      "walls": [
+        {
+          "c": [
+            420,
+            0,
+            420,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            560,
+            0,
+            560,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            140,
+            140,
+            420,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            560,
+            140,
+            840,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            840,
+            420,
+            980,
+            420
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            840,
+            560,
+            980,
+            560
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            840,
+            140,
+            840,
+            420
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            840,
+            560,
+            840,
+            840
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            420,
+            840,
+            420,
+            980
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            560,
+            840,
+            560,
+            980
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            140,
+            840,
+            420,
+            840
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            560,
+            840,
+            840,
+            840
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            35,
+            280,
+            35,
+            700
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            35,
+            280,
+            140,
+            280
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            35,
+            420,
+            140,
+            420
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            35,
+            560,
+            140,
+            560
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            35,
+            700,
+            140,
+            700
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            140,
+            140,
+            140,
+            280
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            140,
+            700,
+            140,
+            840
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        }
+      ],
+      "lights": [],
+      "generation": {
+        "sockets": {
+          "top": "arch1",
+          "right": "arch1",
+          "bottom": "arch1",
+          "left": "empty"
+        }
+      }
+    },
+    {
+      "id": "crypt-t",
+      "baseId": "crypt-t",
+      "name": "Crypt (T-junction)",
+      "categoryPath": [
+        "Side Chambers"
+      ],
+      "tile": {
+        "texture": "modules/tda-prefab-pack/assets/rooms/crypt-t.webp",
+        "thumbnail": "modules/tda-prefab-pack/packs/_thumbs/mausoleum/crypt-t.webp",
+        "width": 980,
+        "height": 980
+      },
+      "walls": [
+        {
+          "c": [
+            420,
+            0,
+            420,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            560,
+            0,
+            560,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            140,
+            140,
+            420,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            560,
+            140,
+            840,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            840,
+            420,
+            980,
+            420
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            840,
+            560,
+            980,
+            560
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            840,
+            140,
+            840,
+            420
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            840,
+            560,
+            840,
+            840
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            420,
+            840,
+            420,
+            980
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            560,
+            840,
+            560,
+            980
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            140,
+            840,
+            420,
+            840
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            560,
+            840,
+            840,
+            840
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            140,
+            140,
+            140,
+            840
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        }
+      ],
+      "lights": [],
+      "generation": {
+        "sockets": {
+          "top": "arch1",
+          "right": "arch1",
+          "bottom": "arch1",
+          "left": "empty"
+        }
+      }
+    },
+    {
+      "id": "columbarium-hall",
+      "baseId": "columbarium-hall",
+      "name": "Columbarium hall (axis, 7x5)",
+      "categoryPath": [
+        "Axis"
+      ],
+      "tile": {
+        "texture": "modules/tda-prefab-pack/assets/rooms/columbarium-hall.webp",
+        "thumbnail": "modules/tda-prefab-pack/packs/_thumbs/mausoleum/columbarium-hall.webp",
+        "width": 1260,
+        "height": 980
+      },
+      "walls": [
+        {
+          "c": [
+            560,
+            0,
+            560,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            700,
+            0,
+            700,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            280,
+            35,
+            560,
+            35
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            280,
+            35,
+            280,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            420,
+            35,
+            420,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            700,
+            35,
+            980,
+            35
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            840,
+            35,
+            840,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            980,
+            35,
+            980,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            140,
+            140,
+            280,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            980,
+            140,
+            1120,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            1120,
+            420,
+            1260,
+            420
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            1120,
+            560,
+            1260,
+            560
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            1120,
+            140,
+            1120,
+            420
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            1120,
+            560,
+            1120,
+            840
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            560,
+            840,
+            560,
+            980
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            700,
+            840,
+            700,
+            980
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            280,
+            945,
+            560,
+            945
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            280,
+            840,
+            280,
+            945
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            420,
+            840,
+            420,
+            945
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            700,
+            945,
+            980,
+            945
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            840,
+            840,
+            840,
+            945
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            980,
+            840,
+            980,
+            945
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            140,
+            840,
+            280,
+            840
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            980,
+            840,
+            1120,
+            840
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            0,
+            420,
+            140,
+            420
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            0,
+            560,
+            140,
+            560
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            140,
+            140,
+            140,
+            420
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            140,
+            560,
+            140,
+            840
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        }
+      ],
+      "lights": []
+    },
+    {
+      "id": "chapel",
+      "baseId": "chapel",
+      "name": "Chapel of Kelemvor (axis, 7x5)",
+      "categoryPath": [
+        "Axis"
+      ],
+      "tile": {
+        "texture": "modules/tda-prefab-pack/assets/rooms/chapel.webp",
+        "thumbnail": "modules/tda-prefab-pack/packs/_thumbs/mausoleum/chapel.webp",
+        "width": 1260,
+        "height": 980
+      },
+      "walls": [
+        {
+          "c": [
+            560,
+            0,
+            560,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            700,
+            0,
+            700,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            140,
+            140,
+            560,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            700,
+            140,
+            1120,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            1120,
+            420,
+            1260,
+            420
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            1120,
+            560,
+            1260,
+            560
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            1120,
+            140,
+            1120,
+            420
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            1120,
+            560,
+            1120,
+            840
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            560,
+            840,
+            560,
+            980
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            700,
+            840,
+            700,
+            980
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            140,
+            840,
+            560,
+            840
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            700,
+            840,
+            1120,
+            840
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            0,
+            420,
+            140,
+            420
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            0,
+            560,
+            140,
+            560
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            140,
+            140,
+            140,
+            420
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            140,
+            560,
+            140,
+            840
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        }
+      ],
+      "lights": [
+        {
+          "x": 420,
+          "y": 630,
+          "config": {
+            "bright": 1,
+            "dim": 3,
+            "color": "#ff9a3c",
+            "alpha": 0.35,
+            "luminosity": 0.5,
+            "animation": {
+              "type": "torch",
+              "speed": 2,
+              "intensity": 3
+            }
+          }
+        },
+        {
+          "x": 840,
+          "y": 630,
+          "config": {
+            "bright": 1,
+            "dim": 3,
+            "color": "#ff9a3c",
+            "alpha": 0.35,
+            "luminosity": 0.5,
+            "animation": {
+              "type": "torch",
+              "speed": 2,
+              "intensity": 3
+            }
+          }
+        }
+      ],
+      "secondaryTiles": [
+        {
+          "texture": "modules/tda-prefab-pack/assets/overlays/chapel-brazier-lit-w.webp",
+          "x": 350,
+          "y": 560,
+          "width": 140,
+          "height": 140,
+          "hidden": true
+        },
+        {
+          "texture": "modules/tda-prefab-pack/assets/overlays/chapel-brazier-lit-e.webp",
+          "x": 770,
+          "y": 560,
+          "width": 140,
+          "height": 140,
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": "tomb",
+      "baseId": "tomb",
+      "name": "Tomb of the founder (axis, 7x5)",
+      "categoryPath": [
+        "Axis"
+      ],
+      "tile": {
+        "texture": "modules/tda-prefab-pack/assets/rooms/tomb.webp",
+        "thumbnail": "modules/tda-prefab-pack/packs/_thumbs/mausoleum/tomb.webp",
+        "width": 1260,
+        "height": 980
+      },
+      "walls": [
+        {
+          "c": [
+            140,
+            140,
+            1120,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            1120,
+            420,
+            1260,
+            420
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            1120,
+            560,
+            1260,
+            560
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            1120,
+            420,
+            1120,
+            560
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20,
+          "door": 1,
+          "ds": 2
+        },
+        {
+          "c": [
+            1120,
+            140,
+            1120,
+            420
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            1120,
+            560,
+            1120,
+            840
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            560,
+            840,
+            560,
+            980
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            700,
+            840,
+            700,
+            980
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            560,
+            840,
+            700,
+            840
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20,
+          "door": 1,
+          "ds": 2
+        },
+        {
+          "c": [
+            140,
+            840,
+            560,
+            840
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            700,
+            840,
+            1120,
+            840
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            0,
+            420,
+            140,
+            420
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            0,
+            560,
+            140,
+            560
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            140,
+            420,
+            140,
+            560
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20,
+          "door": 1,
+          "ds": 2
+        },
+        {
+          "c": [
+            140,
+            140,
+            140,
+            420
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            140,
+            560,
+            140,
+            840
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        }
+      ],
+      "lights": []
+    },
+    {
+      "id": "entrance",
+      "baseId": "entrance",
+      "name": "Entrance hall (axis, 7x5)",
+      "categoryPath": [
+        "Axis"
+      ],
+      "tile": {
+        "texture": "modules/tda-prefab-pack/assets/rooms/entrance.webp",
+        "thumbnail": "modules/tda-prefab-pack/packs/_thumbs/mausoleum/entrance.webp",
+        "width": 1260,
+        "height": 980
+      },
+      "walls": [
+        {
+          "c": [
+            560,
+            0,
+            560,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            700,
+            0,
+            700,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            140,
+            140,
+            560,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            700,
+            140,
+            1120,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            1120,
+            420,
+            1260,
+            420
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            1120,
+            560,
+            1260,
+            560
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            1120,
+            140,
+            1120,
+            420
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            1120,
+            560,
+            1120,
+            840
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            140,
+            840,
+            140,
+            980
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            1120,
+            840,
+            1120,
+            980
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            0,
+            420,
+            140,
+            420
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            0,
+            560,
+            140,
+            560
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            140,
+            140,
+            140,
+            420
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            140,
+            560,
+            140,
+            840
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        }
+      ],
+      "lights": [
+        {
+          "x": 300,
+          "y": 745,
+          "config": {
+            "bright": 1,
+            "dim": 3,
+            "color": "#ff9a3c",
+            "alpha": 0.35,
+            "luminosity": 0.5,
+            "animation": {
+              "type": "torch",
+              "speed": 2,
+              "intensity": 3
+            }
+          }
+        },
+        {
+          "x": 960,
+          "y": 745,
+          "config": {
+            "bright": 1,
+            "dim": 3,
+            "color": "#ff9a3c",
+            "alpha": 0.35,
+            "luminosity": 0.5,
+            "animation": {
+              "type": "torch",
+              "speed": 2,
+              "intensity": 3
+            }
+          }
+        }
+      ],
+      "secondaryTiles": [
+        {
+          "texture": "modules/tda-prefab-pack/assets/overlays/entrance-brazier-lit-w.webp",
+          "x": 230,
+          "y": 675,
+          "width": 140,
+          "height": 140,
+          "hidden": true
+        },
+        {
+          "texture": "modules/tda-prefab-pack/assets/overlays/entrance-brazier-lit-e.webp",
+          "x": 890,
+          "y": 675,
+          "width": 140,
+          "height": 140,
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": "porch",
+      "baseId": "porch",
+      "name": "Porch with steps (9x4)",
+      "categoryPath": [
+        "Axis"
+      ],
+      "tile": {
+        "texture": "modules/tda-prefab-pack/assets/rooms/porch.webp",
+        "thumbnail": "modules/tda-prefab-pack/packs/_thumbs/mausoleum/porch.webp",
+        "width": 1260,
+        "height": 560
+      },
+      "walls": [
+        {
+          "c": [
+            140,
+            0,
+            140,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            1120,
+            0,
+            1120,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            140,
+            140,
+            140,
+            548
+          ],
+          "light": 0,
+          "sight": 0,
+          "sound": 0,
+          "move": 20
+        },
+        {
+          "c": [
+            1120,
+            140,
+            1120,
+            548
+          ],
+          "light": 0,
+          "sight": 0,
+          "sound": 0,
+          "move": 20
+        }
+      ],
+      "lights": []
+    }
+  ]
+}

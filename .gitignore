@@ -1,0 +1,9 @@
+# review sheets and previews made by tools/build.py for sign-off
+review/
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+# os
+.DS_Store
