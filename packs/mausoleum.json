@@ -1556,7 +1556,224 @@
           "move": 20
         }
       ],
-      "lights": []
+      "lights": [
+        {
+          "x": 252,
+          "y": 256,
+          "config": {
+            "bright": 1,
+            "dim": 3,
+            "color": "#ff9a3c",
+            "alpha": 0.35,
+            "luminosity": 0.5,
+            "animation": {
+              "type": "torch",
+              "speed": 2,
+              "intensity": 3
+            }
+          }
+        },
+        {
+          "x": 1008,
+          "y": 256,
+          "config": {
+            "bright": 1,
+            "dim": 3,
+            "color": "#ff9a3c",
+            "alpha": 0.35,
+            "luminosity": 0.5,
+            "animation": {
+              "type": "torch",
+              "speed": 2,
+              "intensity": 3
+            }
+          }
+        }
+      ],
+      "secondaryTiles": [
+        {
+          "texture": "modules/tda-prefab-pack/assets/overlays/tomb-brazier-lit-w.webp",
+          "x": 182,
+          "y": 186,
+          "width": 140,
+          "height": 140,
+          "hidden": true
+        },
+        {
+          "texture": "modules/tda-prefab-pack/assets/overlays/tomb-brazier-lit-e.webp",
+          "x": 938,
+          "y": 186,
+          "width": 140,
+          "height": 140,
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": "tomb-end",
+      "baseId": "tomb-end",
+      "name": "Tomb of the founder, dead end (axis, 7x5)",
+      "categoryPath": [
+        "Axis"
+      ],
+      "tile": {
+        "texture": "modules/tda-prefab-pack/assets/rooms/tomb-end.webp",
+        "thumbnail": "modules/tda-prefab-pack/packs/_thumbs/mausoleum/tomb-end.webp",
+        "width": 1260,
+        "height": 980
+      },
+      "walls": [
+        {
+          "c": [
+            140,
+            140,
+            1120,
+            140
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            1120,
+            140,
+            1120,
+            840
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            560,
+            840,
+            560,
+            980
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            700,
+            840,
+            700,
+            980
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            560,
+            840,
+            700,
+            840
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20,
+          "door": 1,
+          "ds": 2
+        },
+        {
+          "c": [
+            140,
+            840,
+            560,
+            840
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            700,
+            840,
+            1120,
+            840
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        },
+        {
+          "c": [
+            140,
+            140,
+            140,
+            840
+          ],
+          "light": 20,
+          "sight": 20,
+          "sound": 20,
+          "move": 20
+        }
+      ],
+      "lights": [
+        {
+          "x": 252,
+          "y": 256,
+          "config": {
+            "bright": 1,
+            "dim": 3,
+            "color": "#ff9a3c",
+            "alpha": 0.35,
+            "luminosity": 0.5,
+            "animation": {
+              "type": "torch",
+              "speed": 2,
+              "intensity": 3
+            }
+          }
+        },
+        {
+          "x": 1008,
+          "y": 256,
+          "config": {
+            "bright": 1,
+            "dim": 3,
+            "color": "#ff9a3c",
+            "alpha": 0.35,
+            "luminosity": 0.5,
+            "animation": {
+              "type": "torch",
+              "speed": 2,
+              "intensity": 3
+            }
+          }
+        }
+      ],
+      "secondaryTiles": [
+        {
+          "texture": "modules/tda-prefab-pack/assets/overlays/tomb-end-brazier-lit-w.webp",
+          "x": 182,
+          "y": 186,
+          "width": 140,
+          "height": 140,
+          "hidden": true
+        },
+        {
+          "texture": "modules/tda-prefab-pack/assets/overlays/tomb-end-brazier-lit-e.webp",
+          "x": 938,
+          "y": 186,
+          "width": 140,
+          "height": 140,
+          "hidden": true
+        }
+      ]
     },
     {
       "id": "entrance",

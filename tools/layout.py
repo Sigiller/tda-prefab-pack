@@ -1,7 +1,7 @@
 """Tomb of Phylax layout: placements, a stub-alignment check and a preview.
 
-    python tools/layout.py            # check + review/tomb-of-phylax-preview.png
-    python tools/layout.py --json     # print placements for the Foundry assembly macro
+    python tools/layout.py [--layout=3x3|3x5]          # check + review/tomb-of-phylax-preview.png
+    python tools/layout.py [--layout=...] --json       # print placements for the assembly macro
 
 Placements are tile centres in map pixels (origin at the map's top-left), with
 the same clockwise rotation Archive Engine applies around the drop point.
@@ -24,15 +24,27 @@ X = {"L": 490, "M": 1610, "R": 2730}
 def Y(row: int) -> int:
     return 490 + 980 * (row - 1)
 
-PLACEMENTS = [
-    ("columbarium-l", X["L"], Y(1), 0), ("tomb", X["M"], Y(1), 0), ("columbarium-l", X["R"], Y(1), 90),
-    ("crypt-t", X["L"], Y(2), 0), ("columbarium-hall", X["M"], Y(2), 0), ("crypt-t", X["R"], Y(2), 180),
-    ("columbarium-t", X["L"], Y(3), 0), ("chapel", X["M"], Y(3), 0), ("columbarium-t", X["R"], Y(3), 180),
-    ("crypt-t", X["L"], Y(4), 0), ("columbarium-hall", X["M"], Y(4), 180), ("crypt-t", X["R"], Y(4), 180),
-    ("columbarium-l", X["L"], Y(5), 270), ("entrance", X["M"], Y(5), 0), ("columbarium-l", X["R"], Y(5), 180),
-    ("porch", X["M"], 4900 + 280, 0),
-]
-MAP_W, MAP_H = 3220, 4900 + 560      # 23 x 39 squares
+LAYOUTS = {
+    # 3x3 rooms with the tomb as a dead end north of the middle column; chapel in the centre
+    "3x3": ([
+        ("tomb-end", X["M"], Y(1), 0),
+        ("columbarium-l", X["L"], Y(2), 0), ("columbarium-hall", X["M"], Y(2), 0), ("columbarium-l", X["R"], Y(2), 90),
+        ("crypt-t", X["L"], Y(3), 0), ("chapel", X["M"], Y(3), 0), ("crypt-t", X["R"], Y(3), 180),
+        ("columbarium-l", X["L"], Y(4), 270), ("entrance", X["M"], Y(4), 0), ("columbarium-l", X["R"], Y(4), 180),
+        ("porch", X["M"], 3920 + 280, 0),
+    ], 3220, 3920 + 560),
+    # first version: 3x5 rooms, tomb in the north row
+    "3x5": ([
+        ("columbarium-l", X["L"], Y(1), 0), ("tomb", X["M"], Y(1), 0), ("columbarium-l", X["R"], Y(1), 90),
+        ("crypt-t", X["L"], Y(2), 0), ("columbarium-hall", X["M"], Y(2), 0), ("crypt-t", X["R"], Y(2), 180),
+        ("columbarium-t", X["L"], Y(3), 0), ("chapel", X["M"], Y(3), 0), ("columbarium-t", X["R"], Y(3), 180),
+        ("crypt-t", X["L"], Y(4), 0), ("columbarium-hall", X["M"], Y(4), 180), ("crypt-t", X["R"], Y(4), 180),
+        ("columbarium-l", X["L"], Y(5), 270), ("entrance", X["M"], Y(5), 0), ("columbarium-l", X["R"], Y(5), 180),
+        ("porch", X["M"], 4900 + 280, 0),
+    ], 3220, 4900 + 560),
+}
+LAYOUT = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--layout=")), "3x3")
+PLACEMENTS, MAP_W, MAP_H = LAYOUTS[LAYOUT]
 
 
 def rot(x: float, y: float, cx: float, cy: float, deg: int) -> tuple[int, int]:

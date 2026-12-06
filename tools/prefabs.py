@@ -282,23 +282,40 @@ def door_art(cv: Canvas, room: "Room", side: str) -> None:
     cv.fa_prop(STONE_DOOR, cx, cy, squares=1.0, rotation=0 if side in "NS" else 90)
 
 
+def _tomb(openings: set[str], tag: str) -> Canvas:
+    cv = Canvas(9, 7, floor_offset=(2, 3))
+    room = Room(cv, 140, 140, 1120, 840)
+    room.build(openings, doors={side: 2 for side in openings})
+    cv.fa_prop(DAIS, 630, 365, squares=1.0)
+    cv.fa_prop(EFFIGY, 630, 365, squares=0.9)
+    cv.fa_prop(PLAQUE, 630, 625, squares=0.7)
+    # the mourners face each other across the approach (the art faces south by default)
+    cv.fa_prop(GUARD, 420, 700, squares=1.0, rotation=270)
+    cv.fa_prop(GUARD, 840, 700, squares=1.0, rotation=90)
+    # braziers in the two north corners, either side of the dais
+    for x, y in ((252, 256), (1008, 256)):
+        cv.fa_prop(BRAZIER, x, y, squares=1.0)
+        cv.fa_overlay(f"{tag}-brazier-lit-{'w' if x < 630 else 'e'}", BRAZIER_LIT, x, y, squares=1.0)
+        cv.light(x, y, **FIRE_LIGHT)
+    for side in openings:
+        door_art(cv, room, side)
+    return cv
+
+
 def tomb() -> Prefab:
-    """7x5 tomb of Phylax at the north end of the axis. Open W, E, S behind locked stone doors.
+    """7x5 tomb of Phylax on the axis. Open W, E, S behind locked stone doors.
 
     Symmetric about the N-S axis: a dais against the north wall carries the
     knight-effigy sarcophagus; two praying stone mourners flank the south door.
     """
-    cv = Canvas(9, 7, floor_offset=(2, 3))
-    room = Room(cv, 140, 140, 1120, 840)
-    room.build({"W", "E", "S"}, doors={"W": 2, "E": 2, "S": 2})
-    cv.fa_prop(DAIS, 630, 365, squares=1.0)
-    cv.fa_prop(EFFIGY, 630, 365, squares=0.9)
-    cv.fa_prop(PLAQUE, 630, 625, squares=0.7)
-    cv.fa_prop(GUARD, 420, 700, squares=1.0)
-    cv.fa_prop(GUARD, 840, 700, squares=1.0)
-    for side in ("W", "E", "S"):
-        door_art(cv, room, side)
-    return Prefab("tomb", "Tomb of the founder (axis, 7x5)", "Axis", cv, {"W", "E", "S"}, sockets=False)
+    return Prefab("tomb", "Tomb of the founder (axis, 7x5)", "Axis", _tomb({"W", "E", "S"}, "tomb"),
+                  {"W", "E", "S"}, sockets=False)
+
+
+def tomb_end() -> Prefab:
+    """The same tomb as a dead end: only the south passage, behind a locked stone door."""
+    return Prefab("tomb-end", "Tomb of the founder, dead end (axis, 7x5)", "Axis", _tomb({"S"}, "tomb-end"),
+                  {"S"}, sockets=False)
 
 
 PEW = "Furniture/Seating/Benches/Pews/Pew_Wood_Dark_A_2x1.png"
@@ -367,6 +384,7 @@ BUILDERS = {
     "columbarium-hall": columbarium_hall,
     "chapel": chapel,
     "tomb": tomb,
+    "tomb-end": tomb_end,
     "entrance": entrance,
     "porch": porch,
 }
